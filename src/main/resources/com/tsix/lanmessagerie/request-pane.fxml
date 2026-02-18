@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Font?>
+<ScrollPane fitToWidth="true"
+            maxHeight="1.7976931348623157E308"
+            minHeight="-Infinity"
+            prefHeight="200.0"
+            prefWidth="200.0"
+            VBox.vgrow="ALWAYS"
+            xmlns="http://javafx.com/javafx/24.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.tsix.lanmessagerie.controller.RequestController">
+        <content>
+            <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" spacing="5.0">
+                <children>
+                    <HBox alignment="CENTER_LEFT" styleClass="hbox-divider">
+                        <children>
+                            <Text fill="#e6edf7" strokeType="OUTSIDE" strokeWidth="0.0" text="tsiory@192.168.11.2">
+                                <font>
+                                    <Font name="Monospaced Regular" size="13.0" />
+                                </font>
+                            </Text>
+                            <Region HBox.hgrow="ALWAYS" />
+                            <HBox alignment="CENTER_RIGHT" spacing="5.0">
+                                <children>
+                                    <Button mnemonicParsing="false" styleClass="btn-accept" />
+                                    <Button mnemonicParsing="false" styleClass="btn-reject" />
+                                </children>
+                            </HBox>
+                        </children>
+                        <padding>
+                            <Insets bottom="5.0" />
+                        </padding>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" styleClass="hbox-divider">
+                        <children>
+                            <Text fill="#e6edf7" strokeType="OUTSIDE" strokeWidth="0.0" text="tsiory@192.168.11.2">
+                                <font>
+                                    <Font name="Monospaced Regular" size="13.0" />
+                                </font>
+                            </Text>
+                            <Region HBox.hgrow="ALWAYS" />
+                            <HBox alignment="CENTER_RIGHT" spacing="5.0">
+                                <children>
+                                    <Button mnemonicParsing="false" styleClass="btn-accept" />
+                                    <Button mnemonicParsing="false" styleClass="btn-reject" />
+                                </children>
+                            </HBox>
+                        </children>
+                        <padding>
+                            <Insets bottom="5.0" />
+                        </padding>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="37.0" styleClass="hbox-divider">
+                        <children>
+                            <Text fill="#e6edf7" strokeType="OUTSIDE" strokeWidth="0.0" text="tsiory@192.168.11.2">
+                                <font>
+                                    <Font name="Monospaced Regular" size="13.0" />
+                                </font>
+                            </Text>
+                            <Region HBox.hgrow="ALWAYS" />
+                            <HBox alignment="CENTER_RIGHT" spacing="5.0">
+                                <children>
+                                    <Button mnemonicParsing="false" styleClass="btn-accept" />
+                                    <Button mnemonicParsing="false" styleClass="btn-reject" />
+                                </children>
+                            </HBox>
+                        </children>
+                        <padding>
+                            <Insets bottom="5.0" />
+                        </padding>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="64.0" styleClass="hbox-divider">
+                        <children>
+                            <Text fill="#e6edf7" strokeType="OUTSIDE" strokeWidth="0.0" text="tsiory@192.168.11.2">
+                                <font>
+                                    <Font name="Monospaced Regular" size="13.0" />
+                                </font>
+                            </Text>
+                            <Region HBox.hgrow="ALWAYS" />
+                            <HBox alignment="CENTER_RIGHT" spacing="5.0">
+                                <children>
+                                    <Button mnemonicParsing="false" styleClass="btn-accept" />
+                                    <Button mnemonicParsing="false" styleClass="btn-reject" />
+                                </children>
+                            </HBox>
+                        </children>
+                        <padding>
+                            <Insets bottom="5.0" />
+                        </padding>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="91.0" styleClass="hbox-divider">
+                        <children>
+                            <Text fill="#e6edf7" strokeType="OUTSIDE" strokeWidth="0.0" text="tsiory@192.168.11.2">
+                                <font>
+                                    <Font name="Monospaced Regular" size="13.0" />
+                                </font>
+                            </Text>
+                            <Region HBox.hgrow="ALWAYS" />
+                            <HBox alignment="CENTER_RIGHT" spacing="5.0">
+                                <children>
+                                    <Button mnemonicParsing="false" styleClass="btn-accept" />
+                                    <Button mnemonicParsing="false" styleClass="btn-reject" />
+                                </children>
+                            </HBox>
+                        </children>
+                        <padding>
+                            <Insets bottom="5.0" />
+                        </padding>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="118.0" styleClass="hbox-divider">
+                        <children>
+                            <Text fill="#e6edf7" strokeType="OUTSIDE" strokeWidth="0.0" text="tsiory@192.168.11.2">
+                                <font>
+                                    <Font name="Monospaced Regular" size="13.0" />
+                                </font>
+                            </Text>
+                            <Region HBox.hgrow="ALWAYS" />
+                            <HBox alignment="CENTER_RIGHT" spacing="5.0">
+                                <children>
+                                    <Button mnemonicParsing="false" styleClass="btn-accept" />
+                                    <Button mnemonicParsing="false" styleClass="btn-reject" />
+                                </children>
+                            </HBox>
+                        </children>
+                        <padding>
+                            <Insets bottom="5.0" />
+                        </padding>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="145.0" styleClass="hbox-divider">
+                        <children>
+                            <Text fill="#e6edf7" strokeType="OUTSIDE" strokeWidth="0.0" text="tsiory@192.168.11.2">
+                                <font>
+                                    <Font name="Monospaced Regular" size="13.0" />
+                                </font>
+                            </Text>
+                            <Region HBox.hgrow="ALWAYS" />
+                            <HBox alignment="CENTER_RIGHT" spacing="5.0">
+                                <children>
+                                    <Button mnemonicParsing="false" styleClass="btn-accept" />
+                                    <Button mnemonicParsing="false" styleClass="btn-reject" />
+                                </children>
+                            </HBox>
+                        </children>
+                        <padding>
+                            <Insets bottom="5.0" />
+                        </padding>
+                    </HBox>
+                    <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="172.0" styleClass="hbox-divider">
+                        <children>
+                            <Text fill="#e6edf7" strokeType="OUTSIDE" strokeWidth="0.0" text="tsiory@192.168.11.2">
+                                <font>
+                                    <Font name="Monospaced Regular" size="13.0" />
+                                </font>
+                            </Text>
+                            <Region HBox.hgrow="ALWAYS" />
+                            <HBox alignment="CENTER_RIGHT" spacing="5.0">
+                                <children>
+                                    <Button mnemonicParsing="false" styleClass="btn-accept" />
+                                    <Button mnemonicParsing="false" styleClass="btn-reject" />
+                                </children>
+                            </HBox>
+                        </children>
+                        <padding>
+                            <Insets bottom="5.0" />
+                        </padding>
+                    </HBox>
+                </children>
+            </VBox>
+        </content>
+
+</ScrollPane>
